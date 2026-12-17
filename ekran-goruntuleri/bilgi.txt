@@ -1,0 +1,1 @@
+Bu klasörde Gemini ve ChatGPT denemelerine ait PDF çıktıları yer almaktadır.
